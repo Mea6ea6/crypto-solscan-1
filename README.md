@@ -1,1 +1,3 @@
-# crypto-solscan-1
+# Solscan (vol. 1)
+
+__Tools and stack:__ #HTML #CSS #JS #Git #Flex-box #Grid-layout #Bem-methodology

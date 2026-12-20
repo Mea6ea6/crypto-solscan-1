@@ -13,7 +13,7 @@
 
 ## About
 
-A static layout mockup of a Solana NFT "claim" page, made as practice in the Yandex Practicum web development course. It is the first of two takes on the same design (see crypto-solscan-2). Buttons and wallet connection are visual only.
+A static layout mockup of an NFT collection landing page, made as practice in the Yandex Practicum web development course. It is the first of two takes on the same design (see crypto-solscan-2). Buttons and wallet connection are visual only.
 
 Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 
@@ -27,9 +27,9 @@ Educational layout mockup; not affiliated with the brand; names/logos belong to 
 ## Features
 
 - Header with navigation and a "Connect Wallet" button
-- Sections: NFT announcement card, "Connect your wallet" with a Mint Now button, step-by-step Instructions, "Claim the Solana NFTs"
+- Sections: intro card, "Wallet connection (demo)" with a sample card, "How it works" (two placeholder step cards), closing block
 - Gradient buttons, card artwork and a signature graphic built from SVG/PNG assets
-- Responsive layout: media queries at 1440, 1200, 1199, 991, 767 and 580 px
+- Responsive layout: media queries at 1440, 1200, 1199, 991, 767 and 580 px; no horizontal scroll at 390 and 320 px
 - Inter font loaded from Google Fonts
 
 ## Tech stack
@@ -76,4 +76,4 @@ Other pages from the same crypto landing-page practice series:
 
 - Educational layout mockup; not affiliated with the brand; names/logos belong to their owners.
 - Made with the Yandex Practicum web development stack (HTML, CSS, JS, Git, Flexbox, Grid, BEM).
-- `index.html` references `js/main.js`, which is not in the repository; the page has no working scripts.
+- The page has no scripts. Card illustrations are neutral placeholder SVGs; the artwork photo is part of the original layout.
